@@ -1,0 +1,118 @@
+.task-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.task-box {
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 250px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  vertical-align: top;
+}
+
+/* עיצוב למשימה שלא הושלמה */
+.incomplete {
+  background-color: orange;
+  color: black;
+}
+
+/* עיצוב למשימה שהושלמה */
+.complete {
+  background-color: green;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+}
+/* עיצוב כללי למיקום הטופס במרכז */
+.task-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* עיצוב הקופסה של הטופס */
+.task-form {
+  background-color: #ffffff; /* רקע לבן נקי */
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* צל עדין למראה תלת-ממדי */
+  width: 100%;
+  max-width: 450px; /* רוחב מקסימלי מסודר */
+  direction: rtl; /* כיוון טקסט מימין לשמאל */
+}
+
+/* עיצוב הכותרת בתוך הטופס */
+.task-form h2.main-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #ff9800; /* קו תחתון דק בצבע כתום */
+  padding-bottom: 10px;
+}
+
+/* עיצוב שורות הקלט */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+/* עיצוב השדות עצמם */
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s; /* אפקט חלקי במעבר */
+}
+
+/* אפקט כשלוחצים על השדה */
+.form-control:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.1);
+  outline: none;
+}
+
+/* עיצוב מיוחד ל-textarea */
+textarea.form-control {
+  resize: vertical; /* מאפשר לשנות גובה בלבד */
+  min-height: 100px;
+}
+
+/* עיצוב כפתור השליחה */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff9800; /* צבע כתום כמו המשימות */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+/* אפקט כעוברים על הכפתור */
+.btn-submit:hover {
+  background-color: #e68a00; /* כתום כהה יותר */
+}

@@ -1,0 +1,41 @@
+<div class="task-container">
+  
+  <div class="task-form-container">
+    <form [formGroup]="taskForm" (ngSubmit)="onSaveTask()" class="task-form">
+      <h2 class="main-title">הוספת משימה חדשה</h2>
+
+      <div class="form-group">
+        <label>כותרת:</label>
+        <input formControlName="title" class="form-control" />
+      </div>
+      
+      <div class="form-group">
+        <label>תיאור:</label>
+        <textarea formControlName="description" class="form-control"></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label>תאריך:</label>
+        <input type="date" formControlName="dueDate" class="form-control" />
+      </div>
+      
+      <button type="submit" class="btn-submit">הוסף משימה לרשימה</button>
+    </form>
+  </div>
+
+  <hr />
+
+  <h2 class="list-title">:המשימות שלך מהשרת</h2>
+
+  <div class="tasks-grid">
+    <div *ngFor="let t of (tasks$ | async)" 
+         class="task-box" 
+         [ngClass]="{'complete': t.isComplete, 'incomplete': !t.isComplete}">
+      <h3>{{ t.title }}</h3>
+      <p>{{ t.description }}</p>
+      <button (click)="toggleTask(t)">
+        {{ t.isComplete ? 'סמן כלא הושלם' : 'סמן כהושלם' }}
+      </button>
+    </div>
+  </div>
+</div>
