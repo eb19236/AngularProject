@@ -1,0 +1,14 @@
+# Node/Angular
+node_modules/
+dist/
+.angular/
+.output/
+
+# .NET / C#
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+appsettings.Local.json
